@@ -24,3 +24,6 @@ Thumbs.db
 
 # Large build folder
 MyReactApp-win32-x64/
+
+# Large media
+src/assets/p.mp4
